@@ -14,7 +14,7 @@
 2. **Search for a candidate.** Fix those genes as present. A mixed-integer program uses the model's gene–protein–reaction rules to favor smaller active reaction networks while meeting growth and production thresholds.
 3. **Check the candidate.** Remove the search thresholds, maximize growth, then minimize production at that growth rate. Both rates must meet the requested thresholds before DBgDel writes a strategy.
 
-The Python edition uses SciPy/HiGHS. The native MATLAB edition uses Optimization Toolbox or CPLEX. The [original MATLAB/CPLEX implementation](https://github.com/yangziwei96/DBgDel/tree/cffff4e789cc6bf29f2e81e86af94e78d07776b6) checked minimum production separately. See [solver differences and regression results](docs/solver.md) before comparing runs.
+The Python edition uses SciPy/HiGHS. The native MATLAB edition uses Optimization Toolbox or CPLEX. The [original MATLAB/CPLEX implementation](https://github.com/MetNetComp/DBgDel/tree/cffff4e789cc6bf29f2e81e86af94e78d07776b6) checked minimum production separately. See [solver differences and regression results](docs/solver.md) before comparing runs.
 
 ## Installation
 

@@ -8,7 +8,7 @@ authors:
     given-names: Ziwei
   - family-names: Tamura
     given-names: Takeyuki
-repository-code: "https://github.com/yangziwei96/DBgDel"
+repository-code: "https://github.com/MetNetComp/DBgDel"
 preferred-citation:
   type: article
   title: "DBgDel: Database-Enhanced Gene Deletion Framework for Growth-Coupled Production in Genome-Scale Metabolic Models"

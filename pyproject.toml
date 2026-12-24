@@ -16,7 +16,7 @@ dependencies = ["numpy>=1.24", "scipy>=1.11"]
 dbgdel = "dbgdel.cli:main"
 
 [project.urls]
-Repository = "https://github.com/yangziwei96/DBgDel"
+Repository = "https://github.com/MetNetComp/DBgDel"
 
 [tool.setuptools.packages.find]
 where = ["src"]

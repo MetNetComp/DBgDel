@@ -1,6 +1,6 @@
 # Bundled data
 
-All files come from the [submission snapshot](https://github.com/yangziwei96/DBgDel/tree/cffff4e789cc6bf29f2e81e86af94e78d07776b6). The wheel contains the original CBM_model files, three initial_remaining_gene/*_ex.csv presets and 41 Example_gene_deletion_data CSVs. The iML1515 archive is read directly. No downloads or manual extraction are needed.
+All files come from the [submission snapshot](https://github.com/MetNetComp/DBgDel/tree/cffff4e789cc6bf29f2e81e86af94e78d07776b6). The wheel contains the original CBM_model files, three initial_remaining_gene/*_ex.csv presets and 41 Example_gene_deletion_data CSVs. The iML1515 archive is read directly. No downloads or manual extraction are needed.
 
 The submission names [MetNetComp](https://metnetcomp.github.io/database1/indexFiles/index.html) as its strategy source. The 41-file intersection differs from the e_coli_core preset. The files alone do not establish how that preset was derived.
 
