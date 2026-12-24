@@ -112,9 +112,9 @@ The [API reference](docs/api.md) covers custom pools, strategy files and saving 
 
 See [Contributing](CONTRIBUTING.md) for tests and packaging.
 
-## License and data
+## License
 
-The upstream snapshot has no software license file. No new license is granted here. Check [data provenance and terms](docs/datasets.md) before redistribution.
+The DBgDel software is available under the [MIT License](LICENSE). The [bundled models, data and figure](docs/datasets.md#terms) retain their original terms.
 
 ## Citation
 

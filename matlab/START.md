@@ -9,3 +9,7 @@ disp(r.summary)
 ```
 
 Choose a fresh output folder for each run. Python examples in the shared documentation require the separate Python distribution.
+
+## License
+
+The DBgDel software is available under the [MIT License](LICENSE). The [bundled models, data and figure](docs/datasets.md#terms) retain their original terms.

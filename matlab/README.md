@@ -71,3 +71,7 @@ The suite runs the core search and rechecks the four archived strategies. It doe
 ## Numerical details
 
 For models with bounds of magnitude 1000 or larger, the MATLAB LP backend first scales fluxes by 1000 and relaxes extreme bounds in the direction of unbounded flux. It accepts a relaxed optimum only if it lies within the original bounds after rescaling. Otherwise it solves the original LP. This limits cancellation in R2019b. Verification keeps growth fixed at the computed optimum. CPLEX uses the original LP directly.
+
+## License
+
+The DBgDel software is available under the [MIT License](../LICENSE). The [bundled models, data and figure](../docs/datasets.md#terms) retain their original terms.

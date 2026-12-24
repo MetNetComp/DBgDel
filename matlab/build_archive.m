@@ -3,10 +3,10 @@ function path=build_archive()
 root=fileparts(fileparts(mfilename('fullpath')));
 out=fullfile(root,'dist');
 if ~isfolder(out), mkdir(out); end
-path=fullfile(out,'DBgDel-MATLAB-0.1.0.zip');
+path=fullfile(out,'DBgDel-MATLAB-0.1.1.zip');
 tmp=tempname; mkdir(tmp);
 cleanup=onCleanup(@()rmdir(tmp,'s'));
-files={'matlab','src/dbgdel/data','tests/reference','docs','CITATION.cff','examples'};
+files={'matlab','src/dbgdel/data','tests/reference','docs','LICENSE','CITATION.cff','examples'};
 for i=1:numel(files)
     dest=fullfile(tmp,files{i});
     if ~isfolder(fileparts(dest)), mkdir(fileparts(dest)); end

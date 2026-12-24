@@ -24,4 +24,4 @@ For a random control, add `--random-size 195 --seed 7` and change the output dir
 
 ## Terms
 
-The models, figure, reference strategies and source tables retain their original terms. The snapshot does not establish separate redistribution rights for all assets. Check with the rights holders before publishing a distribution. The original baselines and MATLAB scripts remain available at the pinned snapshot above.
+The [MIT License](../LICENSE) covers the DBgDel software. The models, figure, reference strategies and source tables retain their original terms. Check their source terms before redistribution. The original baselines and MATLAB scripts remain available at the pinned snapshot above.
