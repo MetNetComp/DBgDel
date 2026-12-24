@@ -1,6 +1,6 @@
 # DBgDel
 
-**[Download Python (.whl)](https://github.com/yangziwei96/DBgDel/releases/download/v0.1.1/dbgdel-0.1.1-py3-none-any.whl)**  ·  **[Download MATLAB (.zip)](https://github.com/yangziwei96/DBgDel/releases/download/v0.1.1/DBgDel-MATLAB-0.1.1.zip)**  ·  [v0.1.1 release notes](https://github.com/yangziwei96/DBgDel/releases/tag/v0.1.1)
+**[Download Python (.whl)](https://github.com/MetNetComp/DBgDel/releases/download/v0.1.1/dbgdel-0.1.1-py3-none-any.whl)**  ·  **[Download MATLAB (.zip)](https://github.com/MetNetComp/DBgDel/releases/download/v0.1.1/DBgDel-MATLAB-0.1.1.zip)**  ·  [v0.1.1 release notes](https://github.com/MetNetComp/DBgDel/releases/tag/v0.1.1)
 
 **DBgDel searches for gene deletions that couple growth to production of a chosen metabolite.** Give it a constraint-based metabolic model, a target metabolite ID and a set of genes to retain. It returns a gene-by-gene strategy and the minimum target flux the model predicts at maximum growth.
 
