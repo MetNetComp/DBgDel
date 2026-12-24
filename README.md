@@ -1,8 +1,10 @@
 # DBgDel
 
+**[Download Python (.whl)](https://github.com/yangziwei96/DBgDel/releases/download/v0.1.1/dbgdel-0.1.1-py3-none-any.whl)**  ·  **[Download MATLAB (.zip)](https://github.com/yangziwei96/DBgDel/releases/download/v0.1.1/DBgDel-MATLAB-0.1.1.zip)**  ·  [v0.1.1 release notes](https://github.com/yangziwei96/DBgDel/releases/tag/v0.1.1)
+
 **DBgDel searches for gene deletions that couple growth to production of a chosen metabolite.** Give it a constraint-based metabolic model, a target metabolite ID and a set of genes to retain. It returns a gene-by-gene strategy and the minimum target flux the model predicts at maximum growth.
 
-[Paper · IEEE TCBB 2025](https://doi.org/10.1109/TCBBIO.2025.3555999) · [MATLAB](matlab/README.md) · [Python installation](#installation) · [Quick start](#quick-start) · [Your own data](#use-your-own-data) · [Outputs](#read-the-results) · [Python API](#python-api)
+[Paper · IEEE TCBB 2025](https://doi.org/10.1109/TCBBIO.2025.3555999) · [MATLAB](matlab/README.md) · [Python installation](#python) · [Quick start](#quick-start) · [Your own data](#use-your-own-data) · [Outputs](#read-the-results) · [Python API](#python-api)
 
 ## How DBgDel works
 
@@ -18,7 +20,7 @@ The Python edition uses SciPy/HiGHS. The native MATLAB edition uses Optimization
 
 ### MATLAB
 
-From the repository root, run the [native MATLAB package](matlab/README.md) with Optimization Toolbox or select CPLEX with the additional arguments `'Solver','cplex'`.
+Extract the ZIP and open the folder containing both `matlab` and `src`. Run the [native MATLAB package](matlab/README.md) with Optimization Toolbox or select CPLEX with the additional arguments `'Solver','cplex'`.
 
 ```matlab
 addpath('matlab')
@@ -28,14 +30,14 @@ disp(r.summary)
 
 ### Python
 
-Use Python 3.10 or newer in a virtual environment. From the folder containing `pyproject.toml`, run
+Use Python 3.10 or newer in a virtual environment. From the folder containing the downloaded wheel, run
 
 ```bash
-python -m pip install .
+python -m pip install ./dbgdel-0.1.1-py3-none-any.whl
 dbgdel --help
 ```
 
-The installer includes NumPy, SciPy and the bundled models. All examples run locally on CPU.
+To install from source, run `python -m pip install .` from the repository root. Both methods install NumPy, SciPy and the bundled models. All examples run locally on CPU.
 
 ## Quick start
 
