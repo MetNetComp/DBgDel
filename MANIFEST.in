@@ -1,0 +1,5 @@
+recursive-include docs *.md *.png
+recursive-include examples *.py *.csv
+recursive-include tests *.py *.mat
+include CITATION.cff CONTRIBUTING.md
+recursive-include matlab *.m *.md
