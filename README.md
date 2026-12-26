@@ -10,7 +10,7 @@
 
 ![DBgDel workflow from database-derived remaining genes to candidate search](docs/figures/dbgdel-overview.png)
 
-1. **Choose genes to retain.** Use a bundled pool or intersect the lists of genes retained across several strategies for the same model.
+1. **Choose genes to retain.** Use a bundled pool or build one from gene deletion strategies available in [MetNetComp](https://www.genome.jp/metnetcomp/database1/indexFiles/). DBgDel narrows the search by fixing genes that all selected strategies retain.
 2. **Search for a candidate.** Fix those genes as present. A mixed-integer program uses the model's gene–protein–reaction rules to favor smaller active reaction networks while meeting growth and production thresholds.
 3. **Check the candidate.** Remove the search thresholds, maximize growth, then minimize production at that growth rate. Both rates must meet the requested thresholds before DBgDel writes a strategy.
 
@@ -71,7 +71,7 @@ dbgdel run --model runs/toy/toy.mat --target product --pool examples/pool.csv --
 
 Replace the MAT file with your COBRA model, `product` with an exact metabolite ID and [pool.csv](examples/pool.csv) with your own single-column table. See [custom data](docs/custom-data.md) for supported fields, gene rules and controls.
 
-To build a pool, put one remaining-gene CSV per strategy in a directory and pass it to `dbgdel pool --input my_strategies --output runs/pool.csv`. Omitting `--input` uses the bundled 41 example files. Their intersection contains **11 genes**. The original quick start uses a separate **23-gene preset**.
+To build a pool from [MetNetComp](https://www.genome.jp/metnetcomp/database1/indexFiles/), select strategies for a single metabolic model. Save each list of retained genes as a separate CSV in `my_strategies`, then run `dbgdel pool --input my_strategies --output runs/pool.csv`. Omitting `--input` uses the bundled 41 example files. Their intersection contains **11 genes**. The original quick start uses a separate **23-gene preset**.
 
 ```bash
 dbgdel pool --output runs/intersection.csv
